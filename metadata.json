@@ -1,0 +1,6 @@
+{
+  "name": "Soul Strike - Combat Anime 2D",
+  "description": "Un jeu de combat 2D typé anime fluide et dynamique avec 6 personnages uniques, un mode histoire immersif, des combats contre des bots intelligents, des combos spéciaux, des quêtes et une boutique de skins.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
